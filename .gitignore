@@ -1,0 +1,5 @@
+android/.tools/
+android/app/assets/
+android/app/build/
+android/app/dist/
+*.idsig
